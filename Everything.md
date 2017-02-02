@@ -1,0 +1,229 @@
+# Web Design
+## MMP 240 Spring 2017
+
+###General 
+* Time: Friday 9 am - 12:40 pm
+* Classroom: Fiterman 1006
+
+Professor Kyle Greenberg
+
+Email: kyle dot greenberg at nyu dot edu
+
+Office S622C
+
+Office Hours
+Reach out to me on Slack
+
+[Course site](http://github.com/kgrnbrg/mmp240/)
+
+[Slack Channel](http://mmpwds2017.slack.com)
+
+
+###Course Description
+
+This course will introduce students to the process and techniques of web design. Effective website design and site architecture will be explored through critique ofexisting websites and class assignments. An emphasis will be placed on hands-on
+experience designing web pages while coding HTML and CSS manually. Other applications for editing graphic, audio and animation will be introduced.
+
+(Basic Skills: ENG 088 or ESL 062, ACR 094, MAT 011 Prerequisite: MMP100, CIS 180; Co-requisite: none)
+
+###Attendance
+
+At BMCC, the maximum number of absences is limited to one more hour than the number of hours a class meets in one week. For example, you may be enrolled in a four-hour class. In that class, you would be allowed 5 hours of absence (not 5 days). In the case of excessive absences, the instructor has the option to lower the grade or assign an F or WU grade.
+
+###Course Requirements
+
+Grading is based on successful completion of all assignments, class participation and attendance. Assignments must be handed in on time. Points will be deducted for work that is handed in late. Assignments may not be accepted for grading if they are late.
+
+* Teacher evaluation: 10%
+  * Attendance and participation in the course. Students are expected to take part in in-class exercises, lectures, and peer feedback.
+* Assignments: 30%
+  * Aggregate of in class and homework assignments.
+* Midterm: 20%
+ * Midterm will be presented in Week 8.
+* Final: 40%
+ * Final project will be developed over last 3-4 weeks of semester and due on the last day of class.
+* Assignments will be posted on GitHub or Slack with URLs. Grades and comments will be posted on Slack. 20% credit will be taken off any assignments handed in late.
+
+###Software
+
+* Text Editors: Brackets or Sublime
+* Browser: Chrome or Firefox
+* GitHub
+* Adobe Suite
+* Bootstrap
+
+###Textbook 
+
+* HTML & CSS: Design and Build Websites by Jon Duckett
+  * Publisher: Wiley
+  * ISBN: 1118008189
+  * November 8, 2011
+  * [Free PDF version](http://wtf.tw/ref/duckett.pdf) :)
+
+###Computer Labs
+
+Computers are available for student usage in the locations listed on http://www.bmcc.cuny.edu/it
+
+###Tutoring
+
+For MMP and MMA tutoring, please visit BMCC's tutoring schedule.
+
+###Learning Outcomes
+
+* Create a standards compliant, cross-browser web site using XHTML and CSS
+* Implement complex page layouts including multi-column and grid-based designs, without using HTML tables
+* Organize content into a usable web site structure
+* Use a javascript library to implement enhanced interactive functionality
+* Integrate multimedia (video, Flash, images) into a web site
+* Evaluate, critique and defend web site design based on graphic design and user interaction principles
+* Understand and Implement a grid-based web page layout
+* Use a text editor or IDE with to write HTML and CSS with increased speed and efficiency
+
+
+###Plagiarism 
+
+Plagiarism is the presentation of someone else’s ideas, words, or artistic, scientific, or technical work as one’s own creation. Using the idea or work of another is permissible only when the original author is identified. Paraphrasing and summarizing, as well as direct quotations, require citations to the original source. Plagiarism may be intentional or unintentional. Lack of dishonest intent does not necessarily absolve a student of responsibility for plagiarism.
+
+Copying someone else’s HTML or CSS or Javascript is plagiarism. Some websites allow you to copy their code. You can use this code but with the following conditions:
+
+* You check with me to make sure it’s OK.
+* You document the source (author) of the code and if possible a URL to the source in the comments of your HTML or CSS.
+
+Students who are unsure how and when to provide documentation are advised to consult with their instructors. The library has guides designed to help students to appropriately identify a cited work. The full policy can be found on BMCC’s web site, www.bmcc.cuny.edu.
+
+######[source: Professor Chris Stein]
+
+##Schedule
+
+###Week 1: Introduction [2/3]
+
+####In Class
+[Class Slides](https://www.youtube.com/watch?v=YZTJ7DAbU7g&index=1&list=PL43A743AD35D9BB52)
+
+Introduction
+
+[CodeAcademy: Learn HTML](https://www.codecademy.com/courses/html-one-o-one/0/1)
+
+Send me an email (kyle.greenberg@nyu.edu) so I can invite you to the [slack channel](mmpwds2017.slack.com)
+
+####Homework
+##### Assignment 1: Inspiration 
+
+Browse the web and find inspirational sites in each of the three categories below
+
+Content
+Design
+Functionality
+
+You only need to find one site for each category (three total). After you find the sites write down for each site a short description of why you find it inspirational.
+
+Complete the assignment by posting a comment in the #homeworks Slack channel.
+
+Your comment must include:
+
+ * The link to the Inspirational Content site and the description of why it is inspirational.
+ * The link to the Inspirational Design site and the description of why it is inspirational.
+ * The link to the Inspirational Functionality site and the description of why it is inspirational.
+ 
+####Resources
+* [Chris Stein Web Design Videos](https://www.youtube.com/watch?v=YZTJ7DAbU7g&index=1&list=PL43A743AD35D9BB52)
+* [Dan Shiffman, "What is HTML?"](https://www.youtube.com/watch?v=URSH0QpxKo8&feature=youtu.be)
+
+###Week 2: HTML Fundamentals [2/10]
+
+
+<!--HTML/ TEXT EDITORS / FTP-->
+<!--http://240spring13.blogs.peopleio.net/2013/02/04/class-on-2-4-13-html-fundamentals/-->
+
+<!--Assignment 2: Codecademy HTML One O One
+To complete this assignment you need to do the following:
+
+Create an Account at Codecademy
+Visit This course: http://www.codecademy.com/courses/html-one-o-one
+Complete the course
+Go to your Profile at Codecademy (Link is in upper right) and click on Edit Settings.
+Make sure that
+You have a Username
+at least other Codecademy users can see your profile.
+View your Profile (hove your image on the top right and the click “View My Profile”)
+Copy the link to your profile page. It should be something like, http://www.codecademy.com/users/profstein where profstein is your username
+Go to Blackboard to the Assignment #2 and paste in the URL to your profile.
+We did most of this in class on the first day. If you completed the course that day then you’re almost done. You just need to post your link to Blackboard.-->
+ 
+###Week 3: Images [2/17]
+<!--Formatting Images for the web / relative and absolute paths http://www.coffeecup.com/help/articles/absolute-vs-relative-pathslinks/-->
+
+<!--github-->
+
+<!--Assignment #3: HTML Fundamentals – Inspiration Pages
+For this assignment you will create three HTML files that follow these rules:
+
+All three pages should have the same header and navigation
+All three pages should be in the navigation
+For each page you must show what you think are the top three (3) sites from each of our three categories in assignment #1 (Content, Functionality, Design)
+You can only choose sites that people have listed in the comments for that assignment (view assignment # 1)
+Follow this format for each of the sites you list (there is an example in the .txt files)
+Screenshot of the site
+Title of the site
+URL of the site
+Names of people who put the site up in Assignment #1
+The comments they added about the site
+Add your reasons for choosing the site as well
+Here is an example of how it will look when you’re done (admittedly not pretty but we haven’t got to CSS yet).
+
+http://teachingmultimedia.com/mmp240/insp_html/content.html-->
+
+###Week 4: UX & CSS [2/24]
+
+<!--Your assignment is to take the HTML files you completed in Assignment #3 and add CSS to them following these rules:
+All CSS must be in a css file named styles.css and that file must be in a folder named css.
+You must use at least a basic CSS reset (see CSS Fundamentals Part 2 video).
+You must give the page a width (you choose how wide) and center the page.
+Define basic type settings in the body element (font-family, font, line-height)
+Define basic type settings for headers (h1,h2,h3…). You only need to give font sizes for the headers you use.
+The font for the general text (set in body) must be different from the font for headings.
+Add some styling for the links. You can choose what you want to do but at least do something like change the color so it’s not like the default.
+Paragraphs should be separated from each other with a blank line.
+You must use and style at least one id and at least one class.
+Each different type of text on the page (Main title, title of sites, url of sites, names of people, comments) should look different from each other. See image example.
+-->
+<!--announce midterm-->
+
+###Week 5: CSS Positioning & Wireframes [3/3]
+###Week 6: Style Guides & Media Queries [3/10]
+###Week 7: Color & Typography [3/17]
+###Week 8: CCS3: Flexbox, Transitions, Animations, Transforms and Filters & Midterm Workshop [3/24]
+###Week 9  Midterm [3/31]
+###Week 10: Intro to Javascript [4/7]
+###Week 11: HTML Canvas, p5 Dom Library [4/14]
+###Week 12: JQuery [4/21]
+###Week 13: Bootstrap/SASS [4/28]
+###Week 14: Libraries [5/5]
+###Week 15: Review [5/12]
+###Week 16: Final presentations [5/26]
+
+## Tools
+* Resouces about HTML and CSS
+* [HTML Validator](http://validator.w3.org/#validate_by_input)
+* [CSS Validator](http://jigsaw.w3.org/css-validator/#validate-by-input)
+* Where to get images: [Creative Commons](http://search.creativecommons.org/) and [SCX](http://www.scx.hu/)
+* [W3schools](http://www.w3schools.com/)
+
+## Learning / Intro
+* [CodeAcademy: Learn HTML and CSS](https://www.codecademy.com/learn/learn-html-css)
+* [CodeAcademy: Make a Website](https://www.codecademy.com/learn/make-a-website)
+* [CodeAcademy: Make Interactive Website](https://www.codecademy.com/skills/make-an-interactive-website)
+* [How to learn JavaScript properly](http://javascriptissexy.com/how-to-learn-javascript-properly/)
+* [JavaScript the right way](http://www.jstherightway.org/)
+* [Code School](https://www.codeschool.com/paths/javascript)
+* [JavaScript garden](http://bonsaiden.github.io/JavaScript-Garden/)
+* [A re-introduction to JS by Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript)
+* [JavaScript 101 from JQuery](https://learn.jquery.com/javascript-101/)
+* [Dan Shiffman](https://www.youtube.com/user/shiffman/playlists)
+
+## Tools
+* Checking code: [JSLint](http://www.jslint.com/) / [JSHint](http://www.jshint.com)
+* Browser debugging: Chrome Developer Tools ([tutorial](https://developer.chrome.com/extensions/tut_debugging)) / Firebug ([tutorial](http://www.developerfusion.com/article/139949/debugging-javascript-with-firebug/))
+* Mobile debugging [jsconsole.com](http://jsconsole.com)
+* Sharing code snippets (useful for asking questions): [gist.github.com](http://gist.github.com)
+
