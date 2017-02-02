@@ -14,7 +14,7 @@ Office S622C
 Office Hours
 Reach out to me on Slack
 
-[Course site](http://github.com/kgrnbrg/mmp240/)
+[Course site](https://github.com/kgrnbrg/mmp240/wiki/Everything)
 
 [Slack Channel](http://mmpwds2017.slack.com)
 
@@ -208,6 +208,9 @@ Each different type of text on the page (Main title, title of sites, url of site
 * [CSS Validator](http://jigsaw.w3.org/css-validator/#validate-by-input)
 * Where to get images: [Creative Commons](http://search.creativecommons.org/) and [SCX](http://www.scx.hu/)
 * [W3schools](http://www.w3schools.com/)
+
+
+
 
 ## Learning / Intro
 * [CodeAcademy: Learn HTML and CSS](https://www.codecademy.com/learn/learn-html-css)
