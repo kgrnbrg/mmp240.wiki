@@ -100,8 +100,6 @@ Students who are unsure how and when to provide documentation are advised to con
 ####In Class
 [Class Slides](https://www.youtube.com/watch?v=YZTJ7DAbU7g&index=1&list=PL43A743AD35D9BB52)
 
-Introduction
-
 [CodeAcademy: Learn HTML](https://www.codecademy.com/courses/html-one-o-one/0/1)
 
 Send me an email (kyle.greenberg@nyu.edu) so I can invite you to the [slack channel](mmpwds2017.slack.com)
