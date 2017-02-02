@@ -122,7 +122,10 @@ Your comment must include:
  * The link to the Inspirational Content site and the description of why it is inspirational.
  * The link to the Inspirational Design site and the description of why it is inspirational.
  * The link to the Inspirational Functionality site and the description of why it is inspirational.
- 
+
+<b>Also</b>
+Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
+
 ####Resources
 * [Chris Stein Web Design Videos](https://www.youtube.com/watch?v=YZTJ7DAbU7g&index=1&list=PL43A743AD35D9BB52)
 * [Dan Shiffman, "What is HTML?"](https://www.youtube.com/watch?v=URSH0QpxKo8&feature=youtu.be)
