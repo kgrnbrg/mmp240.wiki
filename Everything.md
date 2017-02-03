@@ -128,7 +128,7 @@ Please do not choose Facebook or Google
 <b>Also</b>
 Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 
-Read [Billboard Design 101]http://www.pcworld.com/article/137231/article.html)
+Read [Billboard Design 101](http://www.pcworld.com/article/137231/article.html)
 
 Read [How we Use the Web](http://www.sensible.com/chapter.html)
 
