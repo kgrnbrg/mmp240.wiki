@@ -128,6 +128,10 @@ Please do not choose Facebook or Google
 <b>Also</b>
 Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 
+Read [Billboard Design 101]http://www.pcworld.com/article/137231/article.html)
+
+Read [How we Use the Web](http://www.sensible.com/chapter.html)
+
 ####Resources
 * [Chris Stein Web Design Videos](https://www.youtube.com/watch?v=YZTJ7DAbU7g&index=1&list=PL43A743AD35D9BB52)
 * [Dan Shiffman, "What is HTML?"](https://www.youtube.com/watch?v=URSH0QpxKo8&feature=youtu.be)
