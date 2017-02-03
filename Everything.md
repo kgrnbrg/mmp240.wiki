@@ -113,7 +113,7 @@ Browse the web and find inspirational sites in each of the three categories belo
 * Design
 * Functionality
 
-You only need to find one site for each category (three total). After you find the sites write down for each site a short description of why you find it inspirational.
+You only need to find one site for each category (three total). After you find the sites write down for each site a short description of why you find it inspiring.
 
 Complete the assignment by posting a comment in the #homeworks Slack channel.
 
