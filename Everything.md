@@ -109,9 +109,9 @@ Send me an email (kyle.greenberg@nyu.edu) so I can invite you to the [slack chan
 
 Browse the web and find inspirational sites in each of the three categories below
 
-Content
-Design
-Functionality
+* Content
+* Design
+* Functionality
 
 You only need to find one site for each category (three total). After you find the sites write down for each site a short description of why you find it inspirational.
 
