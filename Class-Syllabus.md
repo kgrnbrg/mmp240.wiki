@@ -136,8 +136,8 @@ Read [How we Use the Web](http://www.sensible.com/chapter.html)
 * [Chris Stein Web Design Videos](https://www.youtube.com/watch?v=YZTJ7DAbU7g&index=1&list=PL43A743AD35D9BB52)
 * [Dan Shiffman, "What is HTML?"](https://www.youtube.com/watch?v=URSH0QpxKo8&feature=youtu.be)
 * [Web Design reddit](https://www.reddit.com/r/web_design/)
-###Week 2: HTML Fundamentals [2/10]
 
+###Week 2: HTML Fundamentals [2/10]
 
 <!--HTML/ TEXT EDITORS / FTP-->
 <!--http://240spring13.blogs.peopleio.net/2013/02/04/class-on-2-4-13-html-fundamentals/-->
