@@ -123,6 +123,8 @@ Your comment must include:
  * The link to the Inspirational Design site and the description of why it is inspirational.
  * The link to the Inspirational Functionality site and the description of why it is inspirational.
 
+Please do not choose Facebook or Google
+
 <b>Also</b>
 Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 
