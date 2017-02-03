@@ -135,7 +135,7 @@ Read [How we Use the Web](http://www.sensible.com/chapter.html)
 ####Resources
 * [Chris Stein Web Design Videos](https://www.youtube.com/watch?v=YZTJ7DAbU7g&index=1&list=PL43A743AD35D9BB52)
 * [Dan Shiffman, "What is HTML?"](https://www.youtube.com/watch?v=URSH0QpxKo8&feature=youtu.be)
-
+* [Web Design reddit](https://www.reddit.com/r/web_design/)
 ###Week 2: HTML Fundamentals [2/10]
 
 
@@ -215,9 +215,6 @@ Each different type of text on the page (Main title, title of sites, url of site
 * [CSS Validator](http://jigsaw.w3.org/css-validator/#validate-by-input)
 * Where to get images: [Creative Commons](http://search.creativecommons.org/) and [SCX](http://www.scx.hu/)
 * [W3schools](http://www.w3schools.com/)
-
-
-
 
 ## Learning / Intro
 * [CodeAcademy: Learn HTML and CSS](https://www.codecademy.com/learn/learn-html-css)
