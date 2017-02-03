@@ -98,7 +98,7 @@ Students who are unsure how and when to provide documentation are advised to con
 ###Week 1: Introduction [2/3]
 
 ####In Class
-[Class Slides](https://www.youtube.com/watch?v=YZTJ7DAbU7g&index=1&list=PL43A743AD35D9BB52)
+[Class Slides](https://docs.google.com/presentation/d/1oQpBRUxRlbUeA3DctQbAq_GC0FfNVGGxMrdQI4MZMvE/edit?usp=sharing)
 
 [CodeAcademy: Learn HTML](https://www.codecademy.com/courses/html-one-o-one/0/1)
 
