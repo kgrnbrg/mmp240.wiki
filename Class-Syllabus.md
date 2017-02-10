@@ -98,7 +98,7 @@ Students who are unsure how and when to provide documentation are advised to con
 ###Week 1: Introduction [2/3]
 
 ####In Class
-[Class Slides](https://docs.google.com/presentation/d/1oQpBRUxRlbUeA3DctQbAq_GC0FfNVGGxMrdQI4MZMvE/edit?usp=sharing)
+[Class Slides](https://www.youtube.com/watch?v=YZTJ7DAbU7g&index=1&list=PL43A743AD35D9BB52)
 
 [CodeAcademy: Learn HTML](https://www.codecademy.com/courses/html-one-o-one/0/1)
 
@@ -109,13 +109,13 @@ Send me an email (kyle.greenberg@nyu.edu) so I can invite you to the [slack chan
 
 Browse the web and find inspirational sites in each of the three categories below
 
-* Content
-* Design
-* Functionality
+Content
+Design
+Functionality
 
-You only need to find one site for each category (three total). After you find the sites write down for each site a short description of why you find it inspiring.
+You only need to find one site for each category (three total). After you find the sites write down for each site a short description of why you find it inspirational.
 
-Complete the assignment by posting a comment in the #homework Slack channel.
+Complete the assignment by posting a comment in the #homeworks Slack channel.
 
 Your comment must include:
 
@@ -123,40 +123,44 @@ Your comment must include:
  * The link to the Inspirational Design site and the description of why it is inspirational.
  * The link to the Inspirational Functionality site and the description of why it is inspirational.
 
-Please do not choose Facebook or Google
-
 <b>Also</b>
 Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
-
-Read [Billboard Design 101](http://www.pcworld.com/article/137231/article.html)
-
-Read [How we Use the Web](http://www.sensible.com/chapter.html)
 
 ####Resources
 * [Chris Stein Web Design Videos](https://www.youtube.com/watch?v=YZTJ7DAbU7g&index=1&list=PL43A743AD35D9BB52)
 * [Dan Shiffman, "What is HTML?"](https://www.youtube.com/watch?v=URSH0QpxKo8&feature=youtu.be)
-* [Web Design reddit](https://www.reddit.com/r/web_design/)
 
 ###Week 2: HTML Fundamentals [2/10]
 
-<!--HTML/ TEXT EDITORS / FTP-->
-<!--http://240spring13.blogs.peopleio.net/2013/02/04/class-on-2-4-13-html-fundamentals/-->
+####In Class
+* Discuss Reading
+* Show and Tell Homework
+* Fundamentals of HTML: [Slides](https://docs.google.com/presentation/d/1sIrWqhKe0YG2_b0jy92sm-OEm4I8f66FVupYPZthwqk/edit?usp=sharing)
+* FTP
 
-<!--Assignment 2: Codecademy HTML One O One
-To complete this assignment you need to do the following:
+####Homework
 
-Create an Account at Codecademy
-Visit This course: http://www.codecademy.com/courses/html-one-o-one
-Complete the course
-Go to your Profile at Codecademy (Link is in upper right) and click on Edit Settings.
-Make sure that
-You have a Username
-at least other Codecademy users can see your profile.
-View your Profile (hove your image on the top right and the click “View My Profile”)
-Copy the link to your profile page. It should be something like, http://www.codecademy.com/users/profstein where profstein is your username
-Go to Blackboard to the Assignment #2 and paste in the URL to your profile.
-We did most of this in class on the first day. If you completed the course that day then you’re almost done. You just need to post your link to Blackboard.-->
- 
+* Create a web page with:
+	* Your name
+	* An image
+	* A list
+	* A link
+	* Extra credit if you include html5 elements [ section, article,etc ]
+* Upload the entire folder as a .zip file to the #homework channel
+* Also read 
+	* Jon Duckett - HTML/CSS:
+     * Chapters 3 (Lists), 4 (Links) & 5 (Images)
+
+####Resources
+
+*	[HTML Validation](http://validator.w3.org/)
+*   Image tools
+    * [Quick and free image editor](http://www.photoshop.com/)
+    * [This tool can be used to take images of and annotate web sites.](http://www.awesomescreenshot.com/)
+    * [When you have the image you want this site (also a program you can download) will reduce the filesize without effecting the image quality.](http://www.jpegmini.com/)
+* [Designing with Web Standards, Jeffrey Zeldman](https://books.google.com/books?id=zZ4K3-vdN3oC)
+* [HTML5 Boilerplate](https://html5boilerplate.com/)
+
 ###Week 3: Images [2/17]
 <!--Formatting Images for the web / relative and absolute paths http://www.coffeecup.com/help/articles/absolute-vs-relative-pathslinks/-->
 
@@ -215,6 +219,9 @@ Each different type of text on the page (Main title, title of sites, url of site
 * [CSS Validator](http://jigsaw.w3.org/css-validator/#validate-by-input)
 * Where to get images: [Creative Commons](http://search.creativecommons.org/) and [SCX](http://www.scx.hu/)
 * [W3schools](http://www.w3schools.com/)
+
+
+
 
 ## Learning / Intro
 * [CodeAcademy: Learn HTML and CSS](https://www.codecademy.com/learn/learn-html-css)
