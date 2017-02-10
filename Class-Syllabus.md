@@ -160,6 +160,7 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
     * [When you have the image you want this site (also a program you can download) will reduce the filesize without effecting the image quality.](http://www.jpegmini.com/)
 * [Designing with Web Standards, Jeffrey Zeldman](https://books.google.com/books?id=zZ4K3-vdN3oC)
 * [HTML5 Boilerplate](https://html5boilerplate.com/)
+* [HTML Boilerplate](http://htmlshell.com/)
 
 ###Week 3: Images [2/17]
 <!--Formatting Images for the web / relative and absolute paths http://www.coffeecup.com/help/articles/absolute-vs-relative-pathslinks/-->
