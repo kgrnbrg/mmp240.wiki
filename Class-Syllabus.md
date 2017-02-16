@@ -160,9 +160,41 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
     * [When you have the image you want this site (also a program you can download) will reduce the filesize without effecting the image quality.](http://www.jpegmini.com/)
 * [Designing with Web Standards, Jeffrey Zeldman](https://books.google.com/books?id=zZ4K3-vdN3oC)
 * [HTML5 Boilerplate](https://html5boilerplate.com/)
-* [HTML Boilerplate](http://htmlshell.com/)
 
 ###Week 3: Images [2/17]
+####In Class
+* Review Homework
+* Absolute Paths 
+* Images workshop
+* Github
+  * Key vocab
+     * repository - Project folder.
+     * commit - A revision to a file or set of files. Add files before committing them. 
+     * fork - A personal copy of another user's repository that lives on your account 
+     * clone - A copy of a repository that lives on your computer instead of on a website's server.
+     * merge - Combine changes. Git can merge changes automatically.
+     *  push - Send your committed changes to a remote repository
+     *  pull - Fetch changes and merge them
+     *  pull request - A request to merge (pull) changes
+     *  remote - A version of a repository that is hosted somewhere else, for example on GitHub's server.
+
+####Homework
+* Choose Your Own Adventure:
+   * Create a multi-page website using what we learned about relative paths
+   * Be creative and try to bring some form of narrative into the "adventure"
+   * Multimedia is encouraged
+* Create a Github account and upload your homework onto github using [GitHub desktop application](https://desktop.github.com/).
+* Read Jon Duckett - HTML/CSS:
+  * Ch. 10: Introducing CSS
+
+####Resources
+* [Shiffman: How to use Github](https://www.youtube.com/watch?v=BCQHnlnPusY&list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV)
+* [github glossary](https://help.github.com/articles/github-glossary/)
+* [Relative/Absolute paths](http://www.coffeecup.com/help/articles/absolute-vs-relative-pathslinks/)
+* [Image formatting](https://www.abetterlemonadestand.com/optimizing-images-for-web/)
+* [12 Common Mistakes for Image Formatting](https://designschool.canva.com/blog/12-common-image-formatting-mistakes-avoid-website/)
+
+
 <!--Formatting Images for the web / relative and absolute paths http://www.coffeecup.com/help/articles/absolute-vs-relative-pathslinks/-->
 
 <!--github-->
