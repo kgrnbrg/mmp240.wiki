@@ -192,6 +192,7 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 * [github glossary](https://help.github.com/articles/github-glossary/)
 * [Relative/Absolute paths](http://www.coffeecup.com/help/articles/absolute-vs-relative-pathslinks/)
 * [Image formatting](https://www.abetterlemonadestand.com/optimizing-images-for-web/)
+* [Image Compressor](https://tinyjpg.com/)
 * [12 Common Mistakes for Image Formatting](https://designschool.canva.com/blog/12-common-image-formatting-mistakes-avoid-website/)
 
 
