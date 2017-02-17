@@ -183,6 +183,7 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
    * Create a multi-page website using what we learned about relative paths
    * Be creative and try to bring some form of narrative into the "adventure"
    * Multimedia is encouraged
+   * 4 pages minimum 
 * Create a Github account and upload your homework onto github using [GitHub desktop application](https://desktop.github.com/).
 * Read Jon Duckett - HTML/CSS:
   * Ch. 10: Introducing CSS
