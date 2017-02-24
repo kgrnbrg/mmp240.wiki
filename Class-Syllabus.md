@@ -183,7 +183,6 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
    * Create a multi-page website using what we learned about relative paths
    * Be creative and try to bring some form of narrative into the "adventure"
    * Multimedia is encouraged
-   * 4 pages minimum 
 * Create a Github account and upload your homework onto github using [GitHub desktop application](https://desktop.github.com/).
 * Read Jon Duckett - HTML/CSS:
   * Ch. 10: Introducing CSS
@@ -197,42 +196,61 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 * [12 Common Mistakes for Image Formatting](https://designschool.canva.com/blog/12-common-image-formatting-mistakes-avoid-website/)
 
 
-<!--Formatting Images for the web / relative and absolute paths http://www.coffeecup.com/help/articles/absolute-vs-relative-pathslinks/-->
-
-<!--github-->
-
-<!--Assignment #3: HTML Fundamentals – Inspiration Pages
-For this assignment you will create three HTML files that follow these rules:
-
-All three pages should have the same header and navigation
-All three pages should be in the navigation
-For each page you must show what you think are the top three (3) sites from each of our three categories in assignment #1 (Content, Functionality, Design)
-You can only choose sites that people have listed in the comments for that assignment (view assignment # 1)
-Follow this format for each of the sites you list (there is an example in the .txt files)
-Screenshot of the site
-Title of the site
-URL of the site
-Names of people who put the site up in Assignment #1
-The comments they added about the site
-Add your reasons for choosing the site as well
-Here is an example of how it will look when you’re done (admittedly not pretty but we haven’t got to CSS yet).
-
-http://teachingmultimedia.com/mmp240/insp_html/content.html-->
-
 ###Week 4: UX & CSS [2/24]
 
-<!--Your assignment is to take the HTML files you completed in Assignment #3 and add CSS to them following these rules:
-All CSS must be in a css file named styles.css and that file must be in a folder named css.
-You must use at least a basic CSS reset (see CSS Fundamentals Part 2 video).
-You must give the page a width (you choose how wide) and center the page.
-Define basic type settings in the body element (font-family, font, line-height)
-Define basic type settings for headers (h1,h2,h3…). You only need to give font sizes for the headers you use.
-The font for the general text (set in body) must be different from the font for headings.
-Add some styling for the links. You can choose what you want to do but at least do something like change the color so it’s not like the default.
-Paragraphs should be separated from each other with a blank line.
-You must use and style at least one id and at least one class.
-Each different type of text on the page (Main title, title of sites, url of sites, names of people, comments) should look different from each other. See image example.
--->
+####In Class
+
+* Review Homework
+* What is UX Design?
+* CSS Fundamentals
+* [Class Slides](https://docs.google.com/presentation/d/1ZI1IHO4wC1vF-2v-eRqqblWV2Qb8EP7mXiKuk-OSOvA/edit?usp=sharing)
+
+####Homework
+
+* [Read Design School for Developers: Sketching and Wireframes](https://webdesign.tutsplus.com/series/design-school-for-developers--webdesign-13793)
+* [Learn Layout](http://learnlayout.com/)
+* Your assignment is to take the HTML files you completed in Assignment #3 and add CSS to them following these rules:
+  * All CSS must be in a css file named styles.css and that file must be in a folder named css.
+  * You must give the page a width (you choose how wide) and center the page.
+  * Define basic type settings in the body element (font-family, font, line-height)
+  * Define basic type settings for headers (h1,h2,h3…). You only need to give font sizes for the headers you use.
+  * The font for the general text (set in body) must be different from the font for headings.
+  * Add some styling for the links. You can choose what you want to do but at least do something like change the color so it’s not like the default.
+  * Paragraphs should be separated from each other with a blank line.
+  * You must use and style at least one id and at least one class.
+  * Each different type of text on the page
+  * (Main title, title of sites, url of sites, names of people, comments) should look different from each other. 
+
+####Resources
+
+* UX Inspiration 
+	* [Design Taxi](http://designtaxi.com/)
+	* [Design Observer](http://designobserver.com/)
+	* [Good](https://www.good.is/)
+	* [Grain Edit](http://grainedit.com/)
+	* [Subtraction](https://www.subtraction.com/)
+	* [Design Boom](http://www.designboom.com/)
+	* [Designing Devices](http://designingdevices.com/)
+	* [Design Thinking](https://designthinking.ideo.com/)
+	* [Fast Company Design](https://www.fastcodesign.com/)
+	* [FFFFound](http://ffffound.com//)
+	* [Form Fifty Five](http://www.formfiftyfive.com/)
+	* [Graphic Exchange](http://www.mr-cup.com/blog.html)
+	* [It’s Nice That](http://www.itsnicethat.com/)
+	* [Many Stuff](http://www.manystuff.org/)
+	* [MotionGrapher](http://motionographer.com/)
+	* [Studio 360](http://www.studio360.org/blogs/studio-360-blog/)
+	* [TSA](http://thestrangeattractor.net/)
+
+* CSS resources
+   *  [Placehold.it](http://placehold.it/)
+   *  [CSS reference](http://reference.sitepoint.com/css)
+   *  [W3 Schools](https://www.w3schools.com/cssref/default.asp)
+   *  [CSS Tables](https://designshack.net/articles/10-css-table-examples)
+   *  [Listamatic](http://css.maxdesign.com.au/listamatic/)
+   *  [CSS-Tricks](https://css-tricks.com/)
+   *  [CSS3 Generator](https://css3gen.com/wp-content/cache/all//index.html)
+
 <!--announce midterm-->
 
 ###Week 5: CSS Positioning & Wireframes [3/3]
