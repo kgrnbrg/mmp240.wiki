@@ -251,9 +251,31 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
    *  [CSS-Tricks](https://css-tricks.com/)
    *  [CSS3 Generator](https://css3gen.com/wp-content/cache/all//index.html)
 
-<!--announce midterm-->
-
 ###Week 5: CSS Positioning & Wireframes [3/3]
+
+####In Class
+
+* Review Homework
+* [Slides](https://docs.google.com/a/nyu.edu/presentation/d/1iPI1GuWl0griF1RNQaiXSKBqXWAdVAhjXiyfkt65Fy8/edit?usp=sharing)
+* [Announce Midterm](https://docs.google.com/a/nyu.edu/document/d/10P2q2qEr34P0dqy4hWVr1gxPK3crGMzPbWzRgWZWDtw/edit?usp=sharing)
+
+####Homework
+
+* Find a website that you like, it can be a website you chose from week 1 and create a Wireframe & Site Map of that website
+* Send me a brief description of what you plan on doing for your Midterm
+* Take text from a favorite song, movie, comic, etc. and create a webpage that represents it using a grid layout. 
+
+####Resources
+
+* Wireframes 
+  * www.creately.com
+  * www.jumpchart.com
+  * www.cacoo.com
+  * www.gliffy.com
+
+* [Grid Guide](https://css-tricks.com/snippets/css/complete-guide-grid/)
+* [More Grid Examples](http://gridbyexample.com/examples/)
+
 ###Week 6: Style Guides & Media Queries [3/10]
 ###Week 7: Color & Typography [3/17]
 ###Week 8: CCS3: Flexbox, Transitions, Animations, Transforms and Filters & Midterm Workshop [3/24]
