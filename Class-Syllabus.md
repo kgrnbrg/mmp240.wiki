@@ -263,7 +263,7 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 
 * Find a website that you like, it can be a website you chose from week 1 and create a Wireframe & Site Map of that website
 * Send me a brief description of what you plan on doing for your Midterm
-* Take text from a favorite song, movie, comic, etc. and create a webpage that represents it using a grid layout. 
+* Take text from a favorite song, movie, comic, etc. and create a webpage that represents it using a grid layout, columns or floats. 
 
 ####Resources
 
