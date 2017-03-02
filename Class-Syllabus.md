@@ -275,6 +275,7 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 
 * [Grid Guide](https://css-tricks.com/snippets/css/complete-guide-grid/)
 * [More Grid Examples](http://gridbyexample.com/examples/)
+* [MORE GRID STUFF](https://tympanus.net/codrops/css_reference/grid/)
 
 ###Week 6: Style Guides & Media Queries [3/10]
 ###Week 7: Color & Typography [3/17]
