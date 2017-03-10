@@ -278,6 +278,40 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 * [MORE GRID STUFF](https://tympanus.net/codrops/css_reference/grid/)
 
 ###Week 6: Style Guides & Media Queries [3/10]
+
+####In Class
+
+* Review homework
+* Media Queries
+  * What are they? 
+  * Why are they important?
+  * How can they make web-pages responsive? 
+  * <b>Action</b> use media queries to make your webpage responsive by changing the style of text, bullet points, and images
+  * Resources
+     *  [1](https://www.w3schools.com/css/css3_mediaqueries_ex.asp), [2](https://www.w3schools.com/css/css3_mediaqueries.asp) , [3](https://css-tricks.com/search-results/?q=media+queries)
+    
+* Style Guides
+  * What are they? Why do web designers use them? 
+  * Githubs,  Wordpress, Yelp
+  * <b>Action</b> look at either one of your past assignments or favorite websites and see if you can create a style guide
+
+* Filezilla
+  * Connecting to Filezilla with your BMCC accounts
+  * Learn about uploading files
+  * Getting an address to an html page on your server
+  * Learn how to live edit something that is hosted on your server
+
+*  Work on your midterm
+  * Send Kyle a description of what they are doing for their midterm
+  * Send Kyle a progress report of what they did today and what they will have by next week
+
+####Homework
+
+* Work on your midterm
+* [Read Importance of Color, Fonts and Icons](https://infoactive.co/data-design/ch15)
+* Create a Style Guide for your midterm. Style Guide should be for HTML & CSS. 
+* [More style guides for inspiration](https://brandfolder.com/blog/shared-story/3-beautiful-brand-kits-guaranteed-to-inspire-you/)
+
 ###Week 7: Color & Typography [3/17]
 ###Week 8: CCS3: Flexbox, Transitions, Animations, Transforms and Filters & Midterm Workshop [3/24]
 ###Week 9  Midterm [3/31]
