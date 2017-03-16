@@ -331,6 +331,8 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 * [O to 255](http://www.0to255.com/)
 * [Font Squirrel](https://www.fontsquirrel.com/)
 * [Fonts in Use](https://fontsinuse.com/)
+
+
 ###Week 8: CCS3: Flexbox, Transitions, Animations, Transforms and Filters & Midterm Workshop [3/24]
 ###Week 9  Midterm [3/31]
 ###Week 10: Intro to Javascript [4/7]
