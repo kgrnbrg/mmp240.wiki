@@ -334,13 +334,21 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 
 
 ###Week 8: CCS3: Flexbox, Transitions, Animations, Transforms and Filters & Midterm Workshop [3/24]
+
 ###Week 9  Midterm [3/31]
+
 ###Week 10: Intro to Javascript [4/7]
+
 ###Week 11: HTML Canvas, p5 Dom Library [4/14]
+
 ###Week 12: JQuery [4/21]
+
 ###Week 13: Bootstrap/SASS [4/28]
+
 ###Week 14: Libraries [5/5]
+
 ###Week 15: Review [5/12]
+
 ###Week 16: Final presentations [5/26]
 
 ## Tools
