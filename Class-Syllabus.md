@@ -313,6 +313,24 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 * [More style guides for inspiration](https://brandfolder.com/blog/shared-story/3-beautiful-brand-kits-guaranteed-to-inspire-you/)
 
 ###Week 7: Color & Typography [3/17]
+
+####In-Class
+* Review Homework
+* Check in with Midterm
+* [Talk about Color and Typography](https://docs.google.com/presentation/d/1rHpunf2z-GGektOxn7Um0PFg8FyCnqDupmykvcztiTg/edit?usp=sharing)
+
+###Homework
+
+* Be prepared to come in next week with a project plan for your midterm (style guide, wireframes, actual content). 
+
+###Resources
+
+* [Font Fling](http://fontfling.com/)
+* [ColorHexa](http://www.colorhexa.com/)
+* [Adobe Color](https://color.adobe.com/explore/?filter=newest)
+* [O to 255](http://www.0to255.com/)
+* [Font Squirrel](https://www.fontsquirrel.com/)
+* [Fonts in Use](https://fontsinuse.com/)
 ###Week 8: CCS3: Flexbox, Transitions, Animations, Transforms and Filters & Midterm Workshop [3/24]
 ###Week 9  Midterm [3/31]
 ###Week 10: Intro to Javascript [4/7]
