@@ -322,6 +322,7 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 ###Homework
 
 * Be prepared to come in next week with a project plan for your midterm (style guide, wireframes, actual content). 
+* [Update] to see if you are looking at this Github, before 11:59 pm next Thursday, please send me a gif on Slack. 
 
 ###Resources
 
@@ -357,8 +358,6 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 * [CSS Validator](http://jigsaw.w3.org/css-validator/#validate-by-input)
 * Where to get images: [Creative Commons](http://search.creativecommons.org/) and [SCX](http://www.scx.hu/)
 * [W3schools](http://www.w3schools.com/)
-
-
 
 
 ## Learning / Intro
