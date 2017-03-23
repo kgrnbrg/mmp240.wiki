@@ -1,7 +1,7 @@
 # Web Design
 ## MMP 240 Spring 2017
 
-###General 
+### General 
 * Time: Friday 9 am - 12:40 pm
 * Classroom: Fiterman 1006
 
@@ -19,18 +19,18 @@ Reach out to me on Slack
 [Slack Channel](http://mmpwds2017.slack.com)
 
 
-###Course Description
+### Course Description
 
 This course will introduce students to the process and techniques of web design. Effective website design and site architecture will be explored through critique ofexisting websites and class assignments. An emphasis will be placed on hands-on
 experience designing web pages while coding HTML and CSS manually. Other applications for editing graphic, audio and animation will be introduced.
 
 (Basic Skills: ENG 088 or ESL 062, ACR 094, MAT 011 Prerequisite: MMP100, CIS 180; Co-requisite: none)
 
-###Attendance
+### Attendance
 
 At BMCC, the maximum number of absences is limited to one more hour than the number of hours a class meets in one week. For example, you may be enrolled in a four-hour class. In that class, you would be allowed 5 hours of absence (not 5 days). In the case of excessive absences, the instructor has the option to lower the grade or assign an F or WU grade.
 
-###Course Requirements
+### Course Requirements
 
 Grading is based on successful completion of all assignments, class participation and attendance. Assignments must be handed in on time. Points will be deducted for work that is handed in late. Assignments may not be accepted for grading if they are late.
 
@@ -44,7 +44,7 @@ Grading is based on successful completion of all assignments, class participatio
  * Final project will be developed over last 3-4 weeks of semester and due on the last day of class.
 * Assignments will be posted on GitHub or Slack with URLs. Grades and comments will be posted on Slack. 20% credit will be taken off any assignments handed in late.
 
-###Software
+### Software
 
 * Text Editors: Brackets or Sublime
 * Browser: Chrome or Firefox
@@ -52,7 +52,7 @@ Grading is based on successful completion of all assignments, class participatio
 * Adobe Suite
 * Bootstrap
 
-###Textbook 
+### Textbook 
 
 * HTML & CSS: Design and Build Websites by Jon Duckett
   * Publisher: Wiley
@@ -60,15 +60,15 @@ Grading is based on successful completion of all assignments, class participatio
   * November 8, 2011
   * [Free PDF version](http://wtf.tw/ref/duckett.pdf) :)
 
-###Computer Labs
+### Computer Labs
 
 Computers are available for student usage in the locations listed on http://www.bmcc.cuny.edu/it
 
-###Tutoring
+### Tutoring
 
 For MMP and MMA tutoring, please visit BMCC's tutoring schedule.
 
-###Learning Outcomes
+### Learning Outcomes
 
 * Create a standards compliant, cross-browser web site using XHTML and CSS
 * Implement complex page layouts including multi-column and grid-based designs, without using HTML tables
@@ -80,7 +80,7 @@ For MMP and MMA tutoring, please visit BMCC's tutoring schedule.
 * Use a text editor or IDE with to write HTML and CSS with increased speed and efficiency
 
 
-###Plagiarism 
+### Plagiarism 
 
 Plagiarism is the presentation of someone else’s ideas, words, or artistic, scientific, or technical work as one’s own creation. Using the idea or work of another is permissible only when the original author is identified. Paraphrasing and summarizing, as well as direct quotations, require citations to the original source. Plagiarism may be intentional or unintentional. Lack of dishonest intent does not necessarily absolve a student of responsibility for plagiarism.
 
@@ -91,20 +91,20 @@ Copying someone else’s HTML or CSS or Javascript is plagiarism. Some websites 
 
 Students who are unsure how and when to provide documentation are advised to consult with their instructors. The library has guides designed to help students to appropriately identify a cited work. The full policy can be found on BMCC’s web site, www.bmcc.cuny.edu.
 
-######[source: Professor Chris Stein]
+###### [source: Professor Chris Stein]
 
-##Schedule
+## Schedule
 
-###Week 1: Introduction [2/3]
+### Week 1: Introduction [2/3]
 
-####In Class
+#### In Class
 [Class Slides](https://www.youtube.com/watch?v=YZTJ7DAbU7g&index=1&list=PL43A743AD35D9BB52)
 
 [CodeAcademy: Learn HTML](https://www.codecademy.com/courses/html-one-o-one/0/1)
 
 Send me an email (kyle.greenberg@nyu.edu) so I can invite you to the [slack channel](mmpwds2017.slack.com)
 
-####Homework
+#### Homework
 ##### Assignment 1: Inspiration 
 
 Browse the web and find inspirational sites in each of the three categories below
@@ -126,19 +126,19 @@ Your comment must include:
 <b>Also</b>
 Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 
-####Resources
+#### Resources
 * [Chris Stein Web Design Videos](https://www.youtube.com/watch?v=YZTJ7DAbU7g&index=1&list=PL43A743AD35D9BB52)
 * [Dan Shiffman, "What is HTML?"](https://www.youtube.com/watch?v=URSH0QpxKo8&feature=youtu.be)
 
-###Week 2: HTML Fundamentals [2/10]
+### Week 2: HTML Fundamentals [2/10]
 
-####In Class
+#### In Class
 * Discuss Reading
 * Show and Tell Homework
 * Fundamentals of HTML: [Slides](https://docs.google.com/presentation/d/1sIrWqhKe0YG2_b0jy92sm-OEm4I8f66FVupYPZthwqk/edit?usp=sharing)
 * FTP
 
-####Homework
+#### Homework
 
 * Create a web page with:
 	* Your name
@@ -151,7 +151,7 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 	* Jon Duckett - HTML/CSS:
      * Chapters 3 (Lists), 4 (Links) & 5 (Images)
 
-####Resources
+#### Resources
 
 *	[HTML Validation](http://validator.w3.org/)
 *   Image tools
@@ -161,8 +161,8 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 * [Designing with Web Standards, Jeffrey Zeldman](https://books.google.com/books?id=zZ4K3-vdN3oC)
 * [HTML5 Boilerplate](https://html5boilerplate.com/)
 
-###Week 3: Images [2/17]
-####In Class
+### Week 3: Images [2/17]
+#### In Class
 * Review Homework
 * Absolute Paths 
 * Images workshop
@@ -178,7 +178,7 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
      *  pull request - A request to merge (pull) changes
      *  remote - A version of a repository that is hosted somewhere else, for example on GitHub's server.
 
-####Homework
+#### Homework
 * Choose Your Own Adventure:
    * Create a multi-page website using what we learned about relative paths
    * Be creative and try to bring some form of narrative into the "adventure"
@@ -187,7 +187,7 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 * Read Jon Duckett - HTML/CSS:
   * Ch. 10: Introducing CSS
 
-####Resources
+#### Resources
 * [Shiffman: How to use Github](https://www.youtube.com/watch?v=BCQHnlnPusY&list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV)
 * [github glossary](https://help.github.com/articles/github-glossary/)
 * [Relative/Absolute paths](http://www.coffeecup.com/help/articles/absolute-vs-relative-pathslinks/)
@@ -196,16 +196,16 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 * [12 Common Mistakes for Image Formatting](https://designschool.canva.com/blog/12-common-image-formatting-mistakes-avoid-website/)
 
 
-###Week 4: UX & CSS [2/24]
+### Week 4: UX & CSS [2/24]
 
-####In Class
+#### In Class
 
 * Review Homework
 * What is UX Design?
 * CSS Fundamentals
 * [Class Slides](https://docs.google.com/presentation/d/1ZI1IHO4wC1vF-2v-eRqqblWV2Qb8EP7mXiKuk-OSOvA/edit?usp=sharing)
 
-####Homework
+#### Homework
 
 * [Read Design School for Developers: Sketching and Wireframes](https://webdesign.tutsplus.com/series/design-school-for-developers--webdesign-13793)
 * [Learn Layout](http://learnlayout.com/)
@@ -221,7 +221,7 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
   * Each different type of text on the page
   * (Main title, title of sites, url of sites, names of people, comments) should look different from each other. 
 
-####Resources
+#### Resources
 
 * UX Inspiration 
 	* [Design Taxi](http://designtaxi.com/)
@@ -251,21 +251,21 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
    *  [CSS-Tricks](https://css-tricks.com/)
    *  [CSS3 Generator](https://css3gen.com/wp-content/cache/all//index.html)
 
-###Week 5: CSS Positioning & Wireframes [3/3]
+### Week 5: CSS Positioning & Wireframes [3/3]
 
-####In Class
+#### In Class
 
 * Review Homework
 * [Slides](https://docs.google.com/a/nyu.edu/presentation/d/1iPI1GuWl0griF1RNQaiXSKBqXWAdVAhjXiyfkt65Fy8/edit?usp=sharing)
 * [Announce Midterm](https://docs.google.com/a/nyu.edu/document/d/10P2q2qEr34P0dqy4hWVr1gxPK3crGMzPbWzRgWZWDtw/edit?usp=sharing)
 
-####Homework
+#### Homework
 
 * Find a website that you like, it can be a website you chose from week 1 and create a Wireframe & Site Map of that website
 * Send me a brief description of what you plan on doing for your Midterm
 * Take text from a favorite song, movie, comic, etc. and create a webpage that represents it using a grid layout, columns or floats. 
 
-####Resources
+#### Resources
 
 * Wireframes 
   * www.creately.com
@@ -277,9 +277,9 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 * [More Grid Examples](http://gridbyexample.com/examples/)
 * [MORE GRID STUFF](https://tympanus.net/codrops/css_reference/grid/)
 
-###Week 6: Style Guides & Media Queries [3/10]
+### Week 6: Style Guides & Media Queries [3/10]
 
-####In Class
+#### In Class
 
 * Review homework
 * Media Queries
@@ -305,25 +305,25 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
   * Send Kyle a description of what they are doing for their midterm
   * Send Kyle a progress report of what they did today and what they will have by next week
 
-####Homework
+#### Homework
 
 * Work on your midterm
 * [Read Importance of Color, Fonts and Icons](https://infoactive.co/data-design/ch15)
 * Create a Style Guide for your midterm. Style Guide should be for HTML & CSS. 
 * [More style guides for inspiration](https://brandfolder.com/blog/shared-story/3-beautiful-brand-kits-guaranteed-to-inspire-you/)
 
-###Week 7: Color & Typography [3/17]
+### Week 7: Color & Typography [3/17]
 
-####In-Class
+#### In-Class
 * Review Homework
 * Check in with Midterm
 * [Talk about Color and Typography](https://docs.google.com/presentation/d/1rHpunf2z-GGektOxn7Um0PFg8FyCnqDupmykvcztiTg/edit?usp=sharing)
 
-###Homework
+### Homework
 
 * Be prepared to come in next week with a project plan for your midterm (style guide, wireframes, actual content). 
 
-###Resources
+### Resources
 
 * [Font Fling](http://fontfling.com/)
 * [ColorHexa](http://www.colorhexa.com/)
@@ -333,38 +333,38 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 * [Fonts in Use](https://fontsinuse.com/)
 
 
-###Week 8: CCS3: Flexbox, Transitions, Animations, Transforms and Filters & Midterm Workshop [3/24]
+### Week 8: CCS3: Flexbox, Transitions, Animations, Transforms and Filters & Midterm Workshop [3/24]
 
-####In-Class
+#### In-Class
 * [Slides](https://docs.google.com/presentation/d/1hH0efOa_byXArQ5gfB3sSHklrrBpNPPCJyqCx2ie7NI/edit?usp=sharing)
 * Midterm Progress Presentation
 
-####Homework
+#### Homework
 * Midterm is due next week!
 * Read about [Designing for Accessibility](https://teachaccess.github.io/tutorial/#/2)
 
-####Resources
+#### Resources
 * [Flexbox codepen example](http://codepen.io/HugoGiraudel/pen/9a9ad8fb040f5efaf4e749b49cae7281)
 * [Flexbox:display](http://flexbox.help/)
 * [CSS Tricks: Flex Box](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 * [Flex Froggy](http://flexboxfroggy.com/)
 * [Responsive Web Patterns](https://developers.google.com/web/fundamentals/design-and-ui/responsive/patterns?hl=en)
 
-###Week 9  Midterm [3/31]
+### Week 9  Midterm [3/31]
 
-###Week 10: Intro to Javascript [4/7]
+### Week 10: Intro to Javascript [4/7]
 
-###Week 11: HTML Canvas, p5 Dom Library [4/14]
+### Week 11: HTML Canvas, p5 Dom Library [4/14]
 
-###Week 12: JQuery [4/21]
+### Week 12: JQuery [4/21]
 
-###Week 13: Bootstrap/SASS [4/28]
+### Week 13: Bootstrap/SASS [4/28]
 
-###Week 14: Libraries [5/5]
+### Week 14: Libraries [5/5]
 
-###Week 15: Review [5/12]
+### Week 15: Review [5/12]
 
-###Week 16: Final presentations [5/26]
+### Week 16: Final presentations [5/26]
 
 ## Tools
 * Resouces about HTML and CSS
