@@ -322,7 +322,6 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 ###Homework
 
 * Be prepared to come in next week with a project plan for your midterm (style guide, wireframes, actual content). 
-* [Update] to see if you are looking at this Github, before 11:59 pm next Thursday, please send me a gif on Slack. 
 
 ###Resources
 
@@ -335,6 +334,21 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 
 
 ###Week 8: CCS3: Flexbox, Transitions, Animations, Transforms and Filters & Midterm Workshop [3/24]
+
+####In-Class
+* [Slides](https://docs.google.com/presentation/d/1hH0efOa_byXArQ5gfB3sSHklrrBpNPPCJyqCx2ie7NI/edit?usp=sharing)
+* Midterm Progress Presentation
+
+####Homework
+* Midterm is due next week!
+* Read about [Designing for Accessibility](https://teachaccess.github.io/tutorial/#/2)
+
+####Resources
+* [Flexbox codepen example](http://codepen.io/HugoGiraudel/pen/9a9ad8fb040f5efaf4e749b49cae7281)
+* [Flexbox:display](http://flexbox.help/)
+* [CSS Tricks: Flex Box](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+* [Flex Froggy](http://flexboxfroggy.com/)
+* [Responsive Web Patterns](https://developers.google.com/web/fundamentals/design-and-ui/responsive/patterns?hl=en)
 
 ###Week 9  Midterm [3/31]
 
@@ -358,6 +372,8 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 * [CSS Validator](http://jigsaw.w3.org/css-validator/#validate-by-input)
 * Where to get images: [Creative Commons](http://search.creativecommons.org/) and [SCX](http://www.scx.hu/)
 * [W3schools](http://www.w3schools.com/)
+
+
 
 
 ## Learning / Intro
