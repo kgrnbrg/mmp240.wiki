@@ -322,6 +322,7 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 ### Homework
 
 * Be prepared to come in next week with a project plan for your midterm (style guide, wireframes, actual content). 
+* Please send Kyle a gif to prove that you are looking at this github
 
 ### Resources
 
