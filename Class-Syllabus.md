@@ -355,6 +355,7 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 ### Week 10: Intro to Javascript [4/7]
 
 ####In-Class
+
 * [Javascript Introduction](https://docs.google.com/presentation/d/1MSjegsaccx3vVNBXirQcIg5vTk7uBfAbQEPVrOaXxmA/edit?usp=sharing)
 * [Javascript P5 & HTML 5 Canvas](https://docs.google.com/presentation/d/15hCJ2N5iDFPLlXYdOkQy0l2Erf6k0LS3HKrNrFqalpk/edit?usp=sharing)
 
@@ -366,6 +367,7 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 * [Extra Credit for midterm](https://docs.google.com/document/d/1waIM6nhB4GeVWzi0o82VuSy68sukNCDvGHB64lV6D3o/edit?usp=sharing)
 
 ####Resources
+
 * Using the [console](https://developers.google.com/web/tools/chrome-devtools/console/?hl=en)
 * [Javascript for Cats](http://jsforcats.com/)
 
