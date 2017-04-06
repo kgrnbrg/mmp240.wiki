@@ -322,7 +322,6 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 ### Homework
 
 * Be prepared to come in next week with a project plan for your midterm (style guide, wireframes, actual content). 
-* Please send Kyle a gif to prove that you are looking at this github
 
 ### Resources
 
@@ -354,18 +353,31 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 ### Week 9  Midterm [3/31]
 
 ### Week 10: Intro to Javascript [4/7]
+####In-Class
+* [Javascript Introduction](https://docs.google.com/presentation/d/1MSjegsaccx3vVNBXirQcIg5vTk7uBfAbQEPVrOaXxmA/edit?usp=sharing)
+* [Javascript P5 & HTML 5 Canvas](https://docs.google.com/presentation/d/15hCJ2N5iDFPLlXYdOkQy0l2Erf6k0LS3HKrNrFqalpk/edit?usp=sharing)
 
-### Week 11: HTML Canvas, p5 Dom Library [4/14]
+#####Homework
 
-### Week 12: JQuery [4/21]
+* Do [Grid Garden](http://cssgridgarden.com/) if you haven't
+* Read from [Duckett](https://www.pdf-archive.com/2015/03/15/javascript/javascript.pdf) Chapters 1-4 
+* [Watch Dan Shiffman "Foundations of Programming](https://www.youtube.com/watch?v=8j0UDiN7my4&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) 
+* [Extra Credit for midterm](https://docs.google.com/document/d/1waIM6nhB4GeVWzi0o82VuSy68sukNCDvGHB64lV6D3o/edit?usp=sharing)
 
-### Week 13: Bootstrap/SASS [4/28]
+####Resources
+* Using the [console](https://developers.google.com/web/tools/chrome-devtools/console/?hl=en)
+* [Javascript for Cats](http://jsforcats.com/)
 
-### Week 14: Libraries [5/5]
 
-### Week 15: Review [5/12]
+### Week 11: HTML Canvas, p5 Dom Library [4/21]
 
-### Week 16: Final presentations [5/26]
+### Week 12: JQuery [4/28]
+
+### Week 13: Bootstrap/SASS [5/5]
+
+### Week 14: Libraries [5/12]
+
+### Week 15: Final presentations [5/26]
 
 ## Tools
 * Resouces about HTML and CSS
