@@ -368,6 +368,7 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 
 ####Resources
 
+* [CodeAcademy Javacript](https://www.codecademy.com/courses/getting-started-v2/0/1?curriculum_id=506324b3a7dffd00020bf661)
 * Using the [console](https://developers.google.com/web/tools/chrome-devtools/console/?hl=en)
 * [Javascript for Cats](http://jsforcats.com/)
 
