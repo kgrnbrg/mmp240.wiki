@@ -368,16 +368,50 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 
 ####Resources
 
-* [CodeAcademy Javacript](https://www.codecademy.com/courses/getting-started-v2/0/1?curriculum_id=506324b3a7dffd00020bf661)
 * Using the [console](https://developers.google.com/web/tools/chrome-devtools/console/?hl=en)
 * [Javascript for Cats](http://jsforcats.com/)
 
 
-### Week 11: HTML Canvas, p5 Dom Library [4/21]
+### Week 11: Javascript [4/21]
 
-### Week 12: JQuery [4/28]
+####Roy Vegas Examples
 
-### Week 13: Bootstrap/SASS [5/5]
+* [Taking input from the user](https://github.com/code-warrior/code-warrior.github.io/tree/master/tutorials/javascript/for-loops/double)
+
+* [The different console methods](https://github.com/code-warrior/code-warrior.github.io/tree/master/tutorials/javascript/console)
+
+* [Different ways to reference a DOM element](https://github.com/code-warrior/code-warrior.github.io/tree/master/tutorials/javascript/dom-referencing)
+
+* [A timer example](https://github.com/code-warrior/code-warrior.github.io/tree/master/tutorials/javascript/timers/timer--example-1)
+
+* [Someone in class asked about event listeners. A simple click event listener example](https://github.com/code-warrior/code-warrior.github.io/tree/master/tutorials/javascript/event-listeners/the-click-event-listener)
+
+#####Email: roy.vanegas@gmail.com
+
+
+### Week 12: JQuery, HTML5 Canvas, P5 Dom Library [4/28]
+
+####In-Class
+
+* [HTML Quiz](https://www.w3schools.com/quiztest/quiztest.asp?Qtest=HTML)
+* [CSS Quiz](https://www.w3schools.com/quiztest/quiztest.asp?qtest=CSS)
+* [Javscript Quiz](https://www.w3schools.com/quiztest/quiztest.asp?qtest=JavaScript)
+* [Slides](https://docs.google.com/presentation/d/1u9G3CPMAThc3tPTPjXUtB1ghr542EuXxuvlc_sfhUto/edit?usp=sharing)
+
+####Homework
+
+* Make something fun
+  * Using JQuery, create two events that change two DOM elements or objects on a webpage. 
+  *  Using p5 DOM library, either recreate the previous JQuery or create two new DOM events on the same webpage.
+
+####Resources
+
+* [p5 beyond the canvas](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+* [jquery event basics](http://learn.jquery.com/events/event-basics)
+* [jquery effects](http://learn.jquery.com/effects/intro-to-effects/)
+* [mystery of jquery object](https://www.smashingmagazine.com/2014/05/mystery-jquery-object-syntax-basic-introduction/)
+
+### Week 13: Bootstrap [5/5]
 
 ### Week 14: Libraries [5/12]
 
