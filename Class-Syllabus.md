@@ -127,12 +127,14 @@ Your comment must include:
 Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 
 #### Resources
+
 * [Chris Stein Web Design Videos](https://www.youtube.com/watch?v=YZTJ7DAbU7g&index=1&list=PL43A743AD35D9BB52)
 * [Dan Shiffman, "What is HTML?"](https://www.youtube.com/watch?v=URSH0QpxKo8&feature=youtu.be)
 
 ### Week 2: HTML Fundamentals [2/10]
 
 #### In Class
+
 * Discuss Reading
 * Show and Tell Homework
 * Fundamentals of HTML: [Slides](https://docs.google.com/presentation/d/1sIrWqhKe0YG2_b0jy92sm-OEm4I8f66FVupYPZthwqk/edit?usp=sharing)
@@ -162,6 +164,7 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 * [HTML5 Boilerplate](https://html5boilerplate.com/)
 
 ### Week 3: Images [2/17]
+
 #### In Class
 * Review Homework
 * Absolute Paths 
@@ -179,6 +182,7 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
      *  remote - A version of a repository that is hosted somewhere else, for example on GitHub's server.
 
 #### Homework
+
 * Choose Your Own Adventure:
    * Create a multi-page website using what we learned about relative paths
    * Be creative and try to bring some form of narrative into the "adventure"
@@ -188,6 +192,7 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
   * Ch. 10: Introducing CSS
 
 #### Resources
+
 * [Shiffman: How to use Github](https://www.youtube.com/watch?v=BCQHnlnPusY&list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV)
 * [github glossary](https://help.github.com/articles/github-glossary/)
 * [Relative/Absolute paths](http://www.coffeecup.com/help/articles/absolute-vs-relative-pathslinks/)
@@ -315,6 +320,7 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 ### Week 7: Color & Typography [3/17]
 
 #### In-Class
+
 * Review Homework
 * Check in with Midterm
 * [Talk about Color and Typography](https://docs.google.com/presentation/d/1rHpunf2z-GGektOxn7Um0PFg8FyCnqDupmykvcztiTg/edit?usp=sharing)
@@ -336,6 +342,7 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 ### Week 8: CCS3: Flexbox, Transitions, Animations, Transforms and Filters & Midterm Workshop [3/24]
 
 #### In-Class
+
 * [Slides](https://docs.google.com/presentation/d/1hH0efOa_byXArQ5gfB3sSHklrrBpNPPCJyqCx2ie7NI/edit?usp=sharing)
 * Midterm Progress Presentation
 
@@ -344,6 +351,7 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 * Read about [Designing for Accessibility](https://teachaccess.github.io/tutorial/#/2)
 
 #### Resources
+
 * [Flexbox codepen example](http://codepen.io/HugoGiraudel/pen/9a9ad8fb040f5efaf4e749b49cae7281)
 * [Flexbox:display](http://flexbox.help/)
 * [CSS Tricks: Flex Box](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
