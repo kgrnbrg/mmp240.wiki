@@ -414,10 +414,12 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 ### Week 13: Bootstrap [5/5]
 
 ####In Class
+
 * [FINAL ANNOUNCEMENT](https://docs.google.com/document/d/16AZP80AeO6zQZimMyx3t0kNDvD-x7F0lYsn6xF4YWUk/edit?usp=sharing)
 * [Slides](https://docs.google.com/presentation/d/1qpH_EtctEetT5yTVM-ETQCh5nHDTdLP3HKd17lqaKaw/edit?usp=sharing)
 
 ####Homework
+
 * Choose your client, create client assesstment, sitemap
 
 ####Resources
@@ -435,13 +437,12 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 ### Week 16: Final presentations [5/26]
 
 ## Tools
+
 * Resouces about HTML and CSS
 * [HTML Validator](http://validator.w3.org/#validate_by_input)
 * [CSS Validator](http://jigsaw.w3.org/css-validator/#validate-by-input)
 * Where to get images: [Creative Commons](http://search.creativecommons.org/) and [SCX](http://www.scx.hu/)
 * [W3schools](http://www.w3schools.com/)
-
-
 
 
 ## Learning / Intro
