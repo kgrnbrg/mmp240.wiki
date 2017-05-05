@@ -429,6 +429,7 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 ####Homework
 
 * Choose your client, create client assesstment, sitemap
+* Make a Bootstrap page of your resume
 
 ####Resources
 
