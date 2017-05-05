@@ -413,9 +413,26 @@ Read from [Duckett](http://wtf.tw/ref/duckett.pdf) Chapters 1&2
 
 ### Week 13: Bootstrap [5/5]
 
+####In Class
+* [FINAL ANNOUNCEMENT](https://docs.google.com/document/d/16AZP80AeO6zQZimMyx3t0kNDvD-x7F0lYsn6xF4YWUk/edit?usp=sharing)
+* [Slides](https://docs.google.com/presentation/d/1qpH_EtctEetT5yTVM-ETQCh5nHDTdLP3HKd17lqaKaw/edit?usp=sharing)
+
+####Homework
+* Choose your client, create client assesstment, sitemap
+
+####Resources
+
+* [Bootstrap Getting Started](http://getbootstrap.com/getting-started/)
+* [List here](https://docs.google.com/presentation/d/1qpH_EtctEetT5yTVM-ETQCh5nHDTdLP3HKd17lqaKaw/edit#slide=id.g191ea23b37_0_834)
+* [Bootstrap CSS](http://getbootstrap.com/css/)
+* [Bootstrap Components](http://getbootstrap.com/components/)
+* [Bootstrap Customize](http://getbootstrap.com/customize/)
+
 ### Week 14: Libraries [5/12]
 
-### Week 15: Final presentations [5/26]
+### Week 15: Work on Finals [5/19]
+
+### Week 16: Final presentations [5/26]
 
 ## Tools
 * Resouces about HTML and CSS
